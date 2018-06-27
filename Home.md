@@ -4,7 +4,9 @@ Word Sense Disambiguation system needed steps to start.
 
 _1- Downloading Wikipedia dump file from [dumps.wikimedia.org](https://dumps.wikimedia.org/)._
 Find the *-meta-current.xml.bz2 file link.
-For example English dump file link is [https://dumps.wikimedia.org/enwiki/20180320/enwiki-20180320-pages-meta-current.xml.bz2](https://dumps.wikimedia.org/enwiki/20180320/enwiki-20180320-pages-meta-current.xml.bz2) or Persian dump file link is [https://dumps.wikimedia.org/fawiki/20180320/fawiki-20180320-pages-meta-current.xml.bz2](https://dumps.wikimedia.org/fawiki/20180320/fawiki-20180320-pages-meta-current.xml.bz2)
+For example 
+* English dump file link is [https://dumps.wikimedia.org/enwiki/20180320/enwiki-20180320-pages-meta-current.xml.bz2](https://dumps.wikimedia.org/enwiki/20180320/enwiki-20180320-pages-meta-current.xml.bz2) 
+* Persian dump file link is [https://dumps.wikimedia.org/fawiki/20180320/fawiki-20180320-pages-meta-current.xml.bz2](https://dumps.wikimedia.org/fawiki/20180320/fawiki-20180320-pages-meta-current.xml.bz2)
 
 _2- Extracting wiki documents from dump file._
 
